@@ -1,0 +1,10 @@
+SQLite is in the public domain: https://sqlite.org/copyright.html
+Microsoft runtime components retain their applicable redistribution terms.
+
+Upstream license sources:
+Tcl: https://raw.githubusercontent.com/tcltk/tcl/core-9-0-4/license.terms
+Tk: https://raw.githubusercontent.com/tcltk/tk/core-9-0-4/license.terms
+OpenSSL: https://raw.githubusercontent.com/openssl/openssl/openssl-3.5.7/LICENSE.txt
+libffi: https://raw.githubusercontent.com/libffi/libffi/v3.4.8/LICENSE
+LibTomMath: https://raw.githubusercontent.com/libtom/libtommath/v1.3.0/LICENSE
+zlib-ng: https://raw.githubusercontent.com/zlib-ng/zlib-ng/develop/LICENSE.md
